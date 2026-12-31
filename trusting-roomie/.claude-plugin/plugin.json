@@ -10,7 +10,7 @@
   },
   "homepage": "https://trustingroomie.com/plugins/",
   "repository": "https://github.com/Trusting-Roomie/plugins",
-  "license": "MIT",
+  "license": "LicenseRef-Proprietary",
   "icon": "./assets/logo.png",
   "documentationUrl": "https://trustingroomie.com/plugins/",
   "supportUrl": "https://github.com/Trusting-Roomie/plugins/issues",

@@ -9,7 +9,7 @@
   },
   "homepage": "https://trustingroomie.com/plugins/",
   "repository": "https://github.com/Trusting-Roomie/plugins",
-  "license": "MIT",
+  "license": "LicenseRef-Proprietary",
   "keywords": ["google-chat", "zalo", "slack", "telegram", "whatsapp", "mcp", "messaging", "chat"],
   "mcpServers": "./.mcp.json",
   "interface": {

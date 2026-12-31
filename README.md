@@ -38,4 +38,6 @@ Slack, Telegram, WhatsApp, Instagram, and Messenger are in beta.
 
 Write to support@trustingroomie.com. Read the [privacy policy](https://trustingroomie.com/privacy/) and [terms](https://trustingroomie.com/terms/).
 
+© 2026 Trusting Roomie. All rights reserved. See the [license](LICENSE).
+
 Trusting Roomie is not affiliated with Google, Zalo, or any other chat platform.
