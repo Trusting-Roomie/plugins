@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roomie": {
+      "type": "http",
+      "url": "https://trustingroomie.com/mcp"
+    }
+  }
+}

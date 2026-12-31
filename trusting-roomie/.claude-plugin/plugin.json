@@ -1,0 +1,20 @@
+{
+  "name": "trusting-roomie",
+  "displayName": "Trusting Roomie",
+  "version": "1.0.0",
+  "description": "Read, search, and reply across your Google Chat and Zalo accounts, with Slack, Telegram, WhatsApp, Instagram, and Messenger in beta. Per-conversation rules and an approval queue control every outgoing message.",
+  "author": {
+    "name": "Trusting Roomie",
+    "email": "support@trustingroomie.com",
+    "url": "https://trustingroomie.com"
+  },
+  "homepage": "https://trustingroomie.com/plugins/",
+  "repository": "https://github.com/Trusting-Roomie/plugins",
+  "license": "MIT",
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://trustingroomie.com/plugins/",
+  "supportUrl": "https://github.com/Trusting-Roomie/plugins/issues",
+  "privacyPolicyUrl": "https://trustingroomie.com/privacy/",
+  "termsOfServiceUrl": "https://trustingroomie.com/terms/",
+  "keywords": ["google-chat", "zalo", "slack", "telegram", "whatsapp", "mcp", "messaging", "chat"]
+}

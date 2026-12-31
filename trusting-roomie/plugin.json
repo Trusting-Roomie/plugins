@@ -1,0 +1,13 @@
+{
+  "name": "trusting-roomie",
+  "displayName": "Trusting Roomie",
+  "description": "Read, search, and reply across your Google Chat and Zalo accounts, with Slack, Telegram, WhatsApp, Instagram, and Messenger in beta. Per-conversation rules and an approval queue control every outgoing message.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "homepage": "https://trustingroomie.com/plugins/",
+  "suggestedPrompts": [
+    "Summarize unread messages across my connected chat accounts from today",
+    "Search my recent chats for open follow-ups or mentions I missed",
+    "Draft a reply to my latest direct message and wait for my approval before sending"
+  ]
+}

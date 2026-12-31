@@ -1,0 +1,20 @@
+{
+  "name": "trusting-roomie",
+  "interface": {
+    "displayName": "Trusting Roomie"
+  },
+  "plugins": [
+    {
+      "name": "trusting-roomie",
+      "source": {
+        "source": "local",
+        "path": "./trusting-roomie"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Communication"
+    }
+  ]
+}

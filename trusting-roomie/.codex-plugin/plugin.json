@@ -1,0 +1,35 @@
+{
+  "name": "trusting-roomie",
+  "version": "1.0.0",
+  "description": "Read, search, and reply across your Google Chat and Zalo accounts, with Slack, Telegram, WhatsApp, Instagram, and Messenger in beta. Per-conversation rules and an approval queue control every outgoing message.",
+  "author": {
+    "name": "Trusting Roomie",
+    "email": "support@trustingroomie.com",
+    "url": "https://trustingroomie.com"
+  },
+  "homepage": "https://trustingroomie.com/plugins/",
+  "repository": "https://github.com/Trusting-Roomie/plugins",
+  "license": "MIT",
+  "keywords": ["google-chat", "zalo", "slack", "telegram", "whatsapp", "mcp", "messaging", "chat"],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Trusting Roomie",
+    "shortDescription": "Google Chat and Zalo in Codex",
+    "longDescription": "Connect your personal chat accounts to Codex. Search conversations, catch up on threads, and draft replies. Outgoing messages follow the rules you set and wait for your approval until you allow a conversation.",
+    "developerName": "Trusting Roomie",
+    "category": "Communication",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://trustingroomie.com",
+    "supportURL": "https://github.com/Trusting-Roomie/plugins/issues",
+    "privacyPolicyURL": "https://trustingroomie.com/privacy/",
+    "termsOfServiceURL": "https://trustingroomie.com/terms/",
+    "defaultPrompt": [
+      "Summarize today's unread messages across my chat accounts",
+      "Find follow-ups I missed in my recent chats",
+      "Draft a reply to my latest direct message and wait for my approval"
+    ],
+    "brandColor": "#15171C",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.png"
+  }
+}

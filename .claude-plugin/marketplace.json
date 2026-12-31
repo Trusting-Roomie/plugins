@@ -1,0 +1,17 @@
+{
+  "name": "trusting-roomie",
+  "description": "Official plugins from Trusting Roomie, the AI assistant for your personal chat accounts.",
+  "owner": {
+    "name": "Trusting Roomie",
+    "email": "support@trustingroomie.com",
+    "url": "https://trustingroomie.com"
+  },
+  "plugins": [
+    {
+      "name": "trusting-roomie",
+      "source": "./trusting-roomie",
+      "description": "Read, search, and reply across your Google Chat and Zalo accounts, with per-conversation rules and an approval queue.",
+      "category": "productivity"
+    }
+  ]
+}
