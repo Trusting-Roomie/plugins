@@ -1,30 +1,41 @@
-# Trusting Roomie plugins
+# Trusting Roomie
 
-This repository is the official plugin marketplace for [Trusting Roomie](https://trustingroomie.com). It works with Claude Code, OpenAI Codex, Cursor, and Google Antigravity.
+Catch up on your chats without opening every one of them. Trusting Roomie lets your AI app read, search, and reply in your Google Chat and Zalo.
 
-| Plugin | What it does |
-| --- | --- |
-| [`trusting-roomie`](trusting-roomie/) | Connects your AI app to your Google Chat and Zalo accounts through the Trusting Roomie MCP server. |
+Ask it things like:
 
-## Install in Claude Code
+- What did I miss today?
+- Who is still waiting for my answer?
+- Draft a reply to my latest message.
+
+Your AI cannot send anything until you allow it.
+
+## Install
+
+First, create an account at [trustingroomie.com](https://trustingroomie.com) and connect your chats.
+
+**Claude Code**
 
 ```
 /plugin install trusting-roomie --marketplace Trusting-Roomie/plugins
 ```
 
-## Install in OpenAI Codex
+Then run `/mcp`, select **roomie**, and sign in.
+
+**Codex**
 
 ```bash
 codex plugin marketplace add Trusting-Roomie/plugins
 codex plugin add trusting-roomie@trusting-roomie
+codex mcp login roomie
 ```
 
-The [plugin README](trusting-roomie/README.md) covers sign-in, permissions, and the other apps.
+**Other apps**: see the [install page](https://trustingroomie.com/plugins/).
 
-## Support
+Slack, Telegram, WhatsApp, Instagram, and Messenger are in beta.
 
-Open an [issue](https://github.com/Trusting-Roomie/plugins/issues) or write to support@trustingroomie.com. Do not post chat content or account details in an issue.
+## Help
 
-## License
+Write to support@trustingroomie.com. Read the [privacy policy](https://trustingroomie.com/privacy/) and [terms](https://trustingroomie.com/terms/).
 
-[MIT](LICENSE). The license covers the files in this repository. The Trusting Roomie service has its own [terms](https://trustingroomie.com/terms/).
+Trusting Roomie is not affiliated with Google, Zalo, or any other chat platform.
